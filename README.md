@@ -30,8 +30,8 @@ Seasoned **IT & Data Center Manager** with **11+ years of progressive experience
 
 | Project | Description | Key Technologies |
 | :--- | :--- | :--- |
-| [**fracture-ai**](https://github.com/Eng-AbdelghanyOmar/fracture-ai) | End-to-end Bone Fracture Detection & Localization prototype trained on **FracAtlas** with automated PDF/Word clinical reporting and patient archiving. | YOLO11, Flask, SQLite, ReportLab, python-docx |
-| [**mammography-xai-pipeline**](https://github.com/Eng-AbdelghanyOmar/mammography-xai-pipeline) | Dual-branch, two-stage Explainable AI pipeline for 2D FFDM mammograms (CC & MLO views) detecting and classifying masses & microcalcifications, evaluated on **CBIS-DDSM**, **VinDr-Mammo**, and **INbreast**. | PyTorch, YOLO11s, SAHI, EfficientNet-B0, Grad-CAM, ProtoPNet, Uncertainty Calibration, Streamlit |
+| **fracture-ai** *(Private Repository)* | End-to-end Bone Fracture Detection & Localization prototype trained on **FracAtlas** with automated PDF/Word clinical reporting and patient archiving. | YOLO11, Flask, SQLite, ReportLab, python-docx |
+| **mammography-xai-pipeline** *(Private Repository)* | Dual-branch, two-stage Explainable AI pipeline for 2D FFDM mammograms (CC & MLO views) detecting and classifying masses & microcalcifications, evaluated on **CBIS-DDSM**, **VinDr-Mammo**, and **INbreast**. | PyTorch, YOLO11s, SAHI, EfficientNet-B0, Grad-CAM, ProtoPNet, Uncertainty Calibration, Streamlit |
 | [**enterprise-it-dc-runbooks**](https://github.com/Eng-AbdelghanyOmar/enterprise-it-dc-runbooks) | Enterprise IT & Data Center governance and recovery runbooks covering servers, networking, SAN/NAS, vCenter, AD, file servers, Exchange, databases, ERP, FortiGate, Kaspersky, and Veeam. | VMware vSphere/vCenter, SAN/NAS, FortiGate, Kaspersky, Veeam, AD, Exchange, SAP S/4HANA |
 
 ---
