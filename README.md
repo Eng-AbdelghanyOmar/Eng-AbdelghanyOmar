@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abdelghany Omar 👋
 
-<!--
-**Eng-AbdelghanyOmar/Eng-AbdelghanyOmar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT & Data Center Manager | AI in Healthcare & Information Security Researcher**
 
-Here are some ideas to get you started:
+- 🔭 Leading technical implementation on a **Dual-Branch Explainable AI (XAI)** pipeline for mammography lesion detection and localization.
+- 🦴 Built **FractureAI**, a YOLO11 + Flask bone fracture detection prototype with automated clinical reporting.
+- 🏢 **11+ years** managing Enterprise IT Infrastructure, Data Center Operations, and Cybersecurity.
+- 🎓 Pursuing a Master's in **AI in Information Security** (Tanta University) and a Professional Master's in **AI in Healthcare** (Military Technical College).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack & Core Expertise
+
+- **AI & Data Science:** Python, PyTorch, YOLO11, EfficientNet, Grad-CAM, Flask, Streamlit, Power BI
+- **Infrastructure & Enterprise Systems:** VMware vSphere/vCenter, SAN/NAS, Veeam, Active Directory, Exchange, SAP S/4HANA, LIMS
+- **Cybersecurity & Networking:** FortiGate, Kaspersky, Enterprise Network Architecture
+- **Web & Databases:** Next.js, Prisma, SQLite, SQL / Oracle
+
+## 🤝 Connect with Me
+
+- **LinkedIn:** [Abdelghany Omar](https://www.linkedin.com/in/abdelghany-omar)
