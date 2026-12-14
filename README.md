@@ -49,8 +49,9 @@ Seasoned **IT & Data Center Manager** with **11+ years of progressive experience
 ---
 
 ## 📜 Licenses & Certifications
-
-1. **Introduction to Modern AI** — *Cisco* *(Issued Nov 2025 · Credential ID: `926b3c11-592c-4deb-818b-5a84e1a56915`)*
+1. **Artificial Intelligence Ambassadors Program - Advanced Level** — *National Telecommunication Institute (NTI)* *(Issued Aug 2026 · Credential ID: `ADV.B3 - 477`)*
+2. **Governance and Digital Transformation Ambassadors Program** — *Nile University* *(Issued Feb 2026 · Credential ID: `GDA - 0694`)*
+3. **Introduction to Modern AI** — *Cisco* *(Issued Nov 2025 · Credential ID: `926b3c11-592c-4deb-818b-5a84e1a56915`)*
 2. **Crisis Management & Negotiation (#119)** — *Military Academy for Postgraduate and Strategic Studies (National Defense College)* *(Issued Oct 2025)*
 3. **E-Learning Fundamentals** — *E-Learning Competence Center (ELCC) - MCIT Egypt* *(Issued Oct 2025)*
 4. **Digital Safety and Security Awareness** — *Cisco* *(Issued Oct 2025)*
